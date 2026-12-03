@@ -95,33 +95,35 @@
           "com.apple.developer.networking.HotspotConfiguration",
           "com.apple.developer.networking.multicast",
           "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.replace-plugin",
           "com.apple.developer.siri",
           "com.apple.developer.storekit.request-data",
           "com.apple.developer.team-identifier",
           "com.apple.developer.ubiquity-container-identifiers",
           "com.apple.developer.ubiquity-kvstore-identifier",
           "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.filtering",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.security.application-groups",
           "keychain-access-groups"
         ],
         "privacy": {
+          "NSAppleMusicUsageDescription": "Facebook uses access to your media library to do things like help you play music and other audio from your device, and to save audio to your device.",
           "NSBluetoothAlwaysUsageDescription": "Facebook uses Bluetooth so you can do things like find and connect to devices and cast videos to TV.",
-          "NSSiriUsageDescription": "This will let Siri help you look for photos on Facebook",
-          "NSCameraUsageDescription": "Facebook uses access to your camera to do things like help you take and share photos, record videos, and use visual effects.\n\nYou can always change this in your device settings.",
-          "NSUserTrackingUsageDescription": "This allows Facebook to provide you with a better ads experience.",
           "NSBluetoothPeripheralUsageDescription": "Facebook uses Bluetooth so you can do things like find and connect to devices and cast videos to TV.",
+          "NSCalendarsFullAccessUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
+          "NSCalendarsUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
+          "NSCameraUsageDescription": "Facebook uses access to your camera to do things like help you take and share photos, record videos, and use visual effects.\n\nYou can always change this in your device settings.",
+          "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Facebook.",
           "NSLocalNetworkUsageDescription": "Facebook uses your local network so you can do things like find and connect to devices and cast videos to TV.",
+          "NSLocationWhenInUseUsageDescription": "Facebook uses this to provide more relevant and personalized experiences, like helping you check-in, find local events and get better ads.",
+          "NSMicrophoneUsageDescription": "Facebook uses access to your microphone to do things like help you record audio, identify songs, search with your voice and use audio effects.\n\nYou can always change this in your device settings.",
           "NSMotionUsageDescription": "Facebook uses this to provide more relevant and personalized experiences.",
           "NSPhotoLibraryAddUsageDescription": "Facebook uses access to your photos to do things like help you save images to your device, share and apply visual effects to your photos and videos, and to suggest photos and videos to share.",
-          "NSAppleMusicUsageDescription": "Facebook uses access to your media library to do things like help you play music and other audio from your device, and to save audio to your device.",
-          "NSCalendarsUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
-          "NSMicrophoneUsageDescription": "Facebook uses access to your microphone to do things like help you record audio, identify songs, search with your voice and use audio effects.\n\nYou can always change this in your device settings.",
-          "NSLocationWhenInUseUsageDescription": "Facebook uses this to provide more relevant and personalized experiences, like helping you check-in, find local events and get better ads.",
-          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Facebook.",
-          "NSCalendarsFullAccessUsageDescription": "This will let Facebook sync events you're hosting or attending to your calendar.",
-          "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
-          "NSPhotoLibraryUsageDescription": "Facebook uses access to your photos to do things like help you share and apply visual effects to your photos and videos, and to suggest photos and videos to share."
+          "NSPhotoLibraryUsageDescription": "Facebook uses access to your photos to do things like help you share and apply visual effects to your photos and videos, and to suggest photos and videos to share.",
+          "NSSiriUsageDescription": "This will let Siri help you look for photos on Facebook",
+          "NSUserTrackingUsageDescription": "This allows Facebook to provide you with a better ads experience."
         }
       },
       "versions": [
@@ -162,27 +164,28 @@
           "com.apple.developer.ubiquity-container-identifiers",
           "com.apple.developer.ubiquity-kvstore-identifier",
           "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.usernotifications.filtering",
           "com.apple.security.application-groups",
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": " This makes some features work with bluetooth accessories.",
-          "NSLocationAlwaysUsageDescription": "This makes some features work, enables location sharing with friends, and more.",
-          "NSSiriUsageDescription": "This lets you use Siri to do things like make calls and read messages.",
-          "NSCameraUsageDescription": "Messenger uses your device’s camera so you can do things like take photos, record and stream videos, make video calls, and create and use filters and effects.",
-          "NSBluetoothPeripheralUsageDescription": "This makes some features work with bluetooth accessories.",
-          "NSPhotoLibraryAddUsageDescription": "This lets you do things like save to your camera roll and enables other features for photos and videos.",
           "NSAppleMusicUsageDescription": "This lets you play Apple Music tracks, add tracks to your music library, and more.",
-          "NSSpeechRecognitionUsageDescription": "Messenger will use speech recognition to generate captions as people speak.",
-          "NSLocationUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
+          "NSBluetoothAlwaysUsageDescription": " This makes some features work with bluetooth accessories.",
+          "NSBluetoothPeripheralUsageDescription": "This makes some features work with bluetooth accessories.",
           "NSCalendarsUsageDescription": "This will let Messenger sync events you're hosting or attending to your calendar.",
-          "NSMicrophoneUsageDescription": "Messenger uses your device’s microphone so you can do things like record video with sound, make voice and video calls, and create voice messages.",
-          "NSLocationWhenInUseUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
           "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Messenger sync events you're hosting or attending to your calendar.",
+          "NSCameraUsageDescription": "Messenger uses your device’s camera so you can do things like take photos, record and stream videos, make video calls, and create and use filters and effects.",
+          "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
           "NSFaceIDUsageDescription": "Messenger uses Face ID to unlock the app.",
           "NSLocationAlwaysAndWhenInUseUsageDescription": "This makes some features work, enables location sharing with friends, and more.",
-          "NSContactsUsageDescription": "Allowing access to your address book helps you see the contacts you can choose to add and helps us provide a better service.",
-          "NSPhotoLibraryUsageDescription": "Messenger uses your device’s photo library from your camera roll so you can do things like share photos and videos."
+          "NSLocationAlwaysUsageDescription": "This makes some features work, enables location sharing with friends, and more.",
+          "NSLocationUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
+          "NSLocationWhenInUseUsageDescription": "Messenger uses this to provide more relevant and personalized experiences, like live location sharing and suggesting local places.",
+          "NSMicrophoneUsageDescription": "Messenger uses your device’s microphone so you can do things like record video with sound, make voice and video calls, and create voice messages.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you do things like save to your camera roll and enables other features for photos and videos.",
+          "NSPhotoLibraryUsageDescription": "Messenger uses your device’s photo library from your camera roll so you can do things like share photos and videos.",
+          "NSSiriUsageDescription": "This lets you use Siri to do things like make calls and read messages.",
+          "NSSpeechRecognitionUsageDescription": "Messenger will use speech recognition to generate captions as people speak."
         }
       },
       "versions": [
@@ -297,56 +300,58 @@
           "com.apple.developer.networking.wifi-info",
           "com.apple.developer.siri",
           "com.apple.developer.storekit.request-data",
+          "com.apple.developer.team-identifier",
           "com.apple.developer.usernotifications.communication",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.security.application-groups",
+          "get-task-allow",
           "keychain-access-groups"
         ],
         "privacy": {
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
           "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSFaceIDUsageDescription": "Face ID is required to authenticate.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
+          "NSCameraUsageDescription": "This lets you create videos using the app.",
           "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created."
+          "NSFaceIDUsageDescription": "Face ID is required to authenticate.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
+          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
+          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
+          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
         }
       },
       "versions": [
         {
-          "version": "21.43.5",
+          "version": "21.47.6",
           "minOSVersion": "17.0",
-          "date": "2026-11-03T04:00:00+03:00",
-          "size": 149520411,
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.43.5.ipa",
-          "localizedDescription": "YouTube Plus v6.0\n\nYouTube Plus Player\n- New built-in player for downloaded videos and for streaming videos straight from YouTube without downloading\n- Queue, video quality selection, subtitles, audio tracks, ambient mode, SponsorBlock, sleep timer, Discord RPC, gestures, mini player, background playback, Picture-in-Picture and more\n- Remembers playback progress and resumes where you left off\n- Option to open videos in the YouTube Plus player instead of YouTube's\n\nDownloads\n- New Downloads tab with shared, separate and private sections\n- Select multiple files and act on them at once\n- Resume interrupted downloads\n- Download whole playlists\n- Download later action in the download menu\n- Edit metadata before and after downloading\n- Convert videos and songs before downloading or any time later\n- Downloads keep running in the background\n- Download sheet remembers the last selected post-download action and encoding preset\n- Improved downloader engine with support for new YouTube versions\n\nParental control\n- Passcode for YouTube and YouTube Plus settings, account switching and the tab bar menu\n- Restricted mode\n- External link blocking\n- Watch history\n- Daily limit and allowed hours\n- Channel blocklist and allowlist\n\nYouTube Player\n- Improved speed controls in the player overlay\n- Inverted fullscreen option in the player overlay\n- Loop button in the player overlay\n- Rearrange the tweak's buttons in the player overlay\n- Option to disable Picture-in-Picture\n- Added \"Don't offer SharePlay\" option\n- Option to keep feed videos muted when pressing the volume buttons\n- Sleep timer can stop playback after a chosen chapter\n- Improved selection of quality, subtitles and audio tracks\n- Set several preferred languages for audio tracks and subtitles\n- Option to enable captions when the preferred audio track isn't available\n- More options to hide buttons under the player and in the context menu\n- Improved playback fix mechanism\n- Fixed YouTube Premium downloads on sideloaded installs (requires a YouTube Premium subscription)\n\nFeed & Shorts\n- Hide sponsored videos in profiles, new Playables and other feed elements (see the Feed section)\n- Hide the new ads in Shorts\n- Improved hiding of unwanted elements\n- Fixed Shorts auto-skip on newer versions\n\nTab bar\n- Add playlists as tabs\n- Improved tab editor, tabs can now be edited offline\n- The Downloads tab no longer reappears on every launch\n\nSponsorBlock\n- Submit segments, vote on existing ones and change their categories\n- View all sponsor segments from the SponsorBlock menu in the player overlay\n\nInterface & Settings\n- Liquid Glass support (enable in Interface settings)\n- The keyboard always stays original regardless of the selected interface, except for the floating keyboard\n- Removed the OLED keyboard on iOS 27 (no longer works on sideload)\n- Fixed sheets not following the YouTube theme\n- More options to hide navigation bar buttons\n- All menus redesigned, improved search bar and Split View support on iPad\n- License status and date in the tweak's settings\n- Fixed random \"Access denied\" errors\n\nOther\n- Adapted for YouTube 21.43 and iPhone Duo: floating tab bar, new channel watermarks, OLED theme in the new feed\n- Fixed playback issues\n- Improved support for legacy versions\n- Improved opening of videos from links"
+          "date": "2026-12-02T015:00:00+03:00",
+          "size": 153970591,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.1+21.47.6.ipa",
+          "localizedDescription": "YouTube Plus v6.0.1\n\n- Added \"Hide subscriptions bar\" option to Navigation bar settings: hides the bar with subscribed channels and the chips below it in the Subscriptions tab\n- \"Hide Lens\" in Shorts settings now also hides the Lens button above the play button when a Short is paused\n- Added Native tab bar to replace YouTube's new floating tab bar\n- Added the YouTube Plus download button under the player\n- Fixed watch history issues\n- Fixed Original preferred captions picking the wrong language on videos with a single audio track, in both the YouTube player and the YTP player\n- Auto-generated captions now prefers auto-generated captions in the original language over translated ones when no official track is available\n- Fixed an audio stutter when entering or leaving Picture-in-Picture in the YTP player\n- Fixed Recaps not opening"
         },
         {
           "version": "21.32.4",
           "minOSVersion": "16.0",
-          "date": "2026-11-03T04:00:00+03:00",
-          "size": 138878175,
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+21.32.4.ipa",
-          "localizedDescription": "YouTube Plus v6.0\n\nYouTube Plus Player\n- New built-in player for downloaded videos and for streaming videos straight from YouTube without downloading\n- Queue, video quality selection, subtitles, audio tracks, ambient mode, SponsorBlock, sleep timer, Discord RPC, gestures, mini player, background playback, Picture-in-Picture and more\n- Remembers playback progress and resumes where you left off\n- Option to open videos in the YouTube Plus player instead of YouTube's\n\nDownloads\n- New Downloads tab with shared, separate and private sections\n- Select multiple files and act on them at once\n- Resume interrupted downloads\n- Download whole playlists\n- Download later action in the download menu\n- Edit metadata before and after downloading\n- Convert videos and songs before downloading or any time later\n- Downloads keep running in the background\n- Download sheet remembers the last selected post-download action and encoding preset\n- Improved downloader engine with support for new YouTube versions\n\nParental control\n- Passcode for YouTube and YouTube Plus settings, account switching and the tab bar menu\n- Restricted mode\n- External link blocking\n- Watch history\n- Daily limit and allowed hours\n- Channel blocklist and allowlist\n\nYouTube Player\n- Improved speed controls in the player overlay\n- Inverted fullscreen option in the player overlay\n- Loop button in the player overlay\n- Rearrange the tweak's buttons in the player overlay\n- Option to disable Picture-in-Picture\n- Added \"Don't offer SharePlay\" option\n- Option to keep feed videos muted when pressing the volume buttons\n- Sleep timer can stop playback after a chosen chapter\n- Improved selection of quality, subtitles and audio tracks\n- Set several preferred languages for audio tracks and subtitles\n- Option to enable captions when the preferred audio track isn't available\n- More options to hide buttons under the player and in the context menu\n- Improved playback fix mechanism\n- Fixed YouTube Premium downloads on sideloaded installs (requires a YouTube Premium subscription)\n\nFeed & Shorts\n- Hide sponsored videos in profiles, new Playables and other feed elements (see the Feed section)\n- Hide the new ads in Shorts\n- Improved hiding of unwanted elements\n- Fixed Shorts auto-skip on newer versions\n\nTab bar\n- Add playlists as tabs\n- Improved tab editor, tabs can now be edited offline\n- The Downloads tab no longer reappears on every launch\n\nSponsorBlock\n- Submit segments, vote on existing ones and change their categories\n- View all sponsor segments from the SponsorBlock menu in the player overlay\n\nInterface & Settings\n- Liquid Glass support (enable in Interface settings)\n- The keyboard always stays original regardless of the selected interface, except for the floating keyboard\n- Removed the OLED keyboard on iOS 27 (no longer works on sideload)\n- Fixed sheets not following the YouTube theme\n- More options to hide navigation bar buttons\n- All menus redesigned, improved search bar and Split View support on iPad\n- License status and date in the tweak's settings\n- Fixed random \"Access denied\" errors\n\nOther\n- Adapted for YouTube 21.43 and iPhone Duo: floating tab bar, new channel watermarks, OLED theme in the new feed\n- Fixed playback issues\n- Improved support for legacy versions\n- Improved opening of videos from links"
+          "date": "2026-12-02T015:00:00+03:00",
+          "size": 138942962,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.1+21.32.4.ipa",
+          "localizedDescription": "YouTube Plus v6.0.1\n\n- Added \"Hide subscriptions bar\" option to Navigation bar settings: hides the bar with subscribed channels and the chips below it in the Subscriptions tab\n- \"Hide Lens\" in Shorts settings now also hides the Lens button above the play button when a Short is paused\n- Added Native tab bar to replace YouTube's new floating tab bar\n- Added the YouTube Plus download button under the player\n- Fixed watch history issues\n- Fixed Original preferred captions picking the wrong language on videos with a single audio track, in both the YouTube player and the YTP player\n- Auto-generated captions now prefers auto-generated captions in the original language over translated ones when no official track is available\n- Fixed an audio stutter when entering or leaving Picture-in-Picture in the YTP player\n- Fixed Recaps not opening"
         },
         {
           "version": "20.21.6",
           "minOSVersion": "15.0",
-          "date": "2026-11-03T04:00:00+03:00",
-          "size": 124589969,
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+20.21.6.ipa",
-          "localizedDescription": "YouTube Plus v6.0\n\nYouTube Plus Player\n- New built-in player for downloaded videos and for streaming videos straight from YouTube without downloading\n- Queue, video quality selection, subtitles, audio tracks, ambient mode, SponsorBlock, sleep timer, Discord RPC, gestures, mini player, background playback, Picture-in-Picture and more\n- Remembers playback progress and resumes where you left off\n- Option to open videos in the YouTube Plus player instead of YouTube's\n\nDownloads\n- New Downloads tab with shared, separate and private sections\n- Select multiple files and act on them at once\n- Resume interrupted downloads\n- Download whole playlists\n- Download later action in the download menu\n- Edit metadata before and after downloading\n- Convert videos and songs before downloading or any time later\n- Downloads keep running in the background\n- Download sheet remembers the last selected post-download action and encoding preset\n- Improved downloader engine with support for new YouTube versions\n\nParental control\n- Passcode for YouTube and YouTube Plus settings, account switching and the tab bar menu\n- Restricted mode\n- External link blocking\n- Watch history\n- Daily limit and allowed hours\n- Channel blocklist and allowlist\n\nYouTube Player\n- Improved speed controls in the player overlay\n- Inverted fullscreen option in the player overlay\n- Loop button in the player overlay\n- Rearrange the tweak's buttons in the player overlay\n- Option to disable Picture-in-Picture\n- Added \"Don't offer SharePlay\" option\n- Option to keep feed videos muted when pressing the volume buttons\n- Sleep timer can stop playback after a chosen chapter\n- Improved selection of quality, subtitles and audio tracks\n- Set several preferred languages for audio tracks and subtitles\n- Option to enable captions when the preferred audio track isn't available\n- More options to hide buttons under the player and in the context menu\n- Improved playback fix mechanism\n- Fixed YouTube Premium downloads on sideloaded installs (requires a YouTube Premium subscription)\n\nFeed & Shorts\n- Hide sponsored videos in profiles, new Playables and other feed elements (see the Feed section)\n- Hide the new ads in Shorts\n- Improved hiding of unwanted elements\n- Fixed Shorts auto-skip on newer versions\n\nTab bar\n- Add playlists as tabs\n- Improved tab editor, tabs can now be edited offline\n- The Downloads tab no longer reappears on every launch\n\nSponsorBlock\n- Submit segments, vote on existing ones and change their categories\n- View all sponsor segments from the SponsorBlock menu in the player overlay\n\nInterface & Settings\n- Liquid Glass support (enable in Interface settings)\n- The keyboard always stays original regardless of the selected interface, except for the floating keyboard\n- Removed the OLED keyboard on iOS 27 (no longer works on sideload)\n- Fixed sheets not following the YouTube theme\n- More options to hide navigation bar buttons\n- All menus redesigned, improved search bar and Split View support on iPad\n- License status and date in the tweak's settings\n- Fixed random \"Access denied\" errors\n\nOther\n- Adapted for YouTube 21.43 and iPhone Duo: floating tab bar, new channel watermarks, OLED theme in the new feed\n- Fixed playback issues\n- Improved support for legacy versions\n- Improved opening of videos from links"
+          "date": "2026-12-02T015:00:00+03:00",
+          "size": 124654743,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.1+20.21.6.ipa",
+          "localizedDescription": "YouTube Plus v6.0.1\n\n- Added \"Hide subscriptions bar\" option to Navigation bar settings: hides the bar with subscribed channels and the chips below it in the Subscriptions tab\n- \"Hide Lens\" in Shorts settings now also hides the Lens button above the play button when a Short is paused\n- Added Native tab bar to replace YouTube's new floating tab bar\n- Added the YouTube Plus download button under the player\n- Fixed watch history issues\n- Fixed Original preferred captions picking the wrong language on videos with a single audio track, in both the YouTube player and the YTP player\n- Auto-generated captions now prefers auto-generated captions in the original language over translated ones when no official track is available\n- Fixed an audio stutter when entering or leaving Picture-in-Picture in the YTP player\n- Fixed Recaps not opening"
         },
         {
           "version": "19.20.2",
           "minOSVersion": "14.0",
-          "date": "2026-11-03T04:00:00+03:00",
-          "size": 118802184,
-          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0+19.20.2.ipa",
-          "localizedDescription": "YouTube Plus v6.0\n\nYouTube Plus Player\n- New built-in player for downloaded videos and for streaming videos straight from YouTube without downloading\n- Queue, video quality selection, subtitles, audio tracks, ambient mode, SponsorBlock, sleep timer, Discord RPC, gestures, mini player, background playback, Picture-in-Picture and more\n- Remembers playback progress and resumes where you left off\n- Option to open videos in the YouTube Plus player instead of YouTube's\n\nDownloads\n- New Downloads tab with shared, separate and private sections\n- Select multiple files and act on them at once\n- Resume interrupted downloads\n- Download whole playlists\n- Download later action in the download menu\n- Edit metadata before and after downloading\n- Convert videos and songs before downloading or any time later\n- Downloads keep running in the background\n- Download sheet remembers the last selected post-download action and encoding preset\n- Improved downloader engine with support for new YouTube versions\n\nParental control\n- Passcode for YouTube and YouTube Plus settings, account switching and the tab bar menu\n- Restricted mode\n- External link blocking\n- Watch history\n- Daily limit and allowed hours\n- Channel blocklist and allowlist\n\nYouTube Player\n- Improved speed controls in the player overlay\n- Inverted fullscreen option in the player overlay\n- Loop button in the player overlay\n- Rearrange the tweak's buttons in the player overlay\n- Option to disable Picture-in-Picture\n- Added \"Don't offer SharePlay\" option\n- Option to keep feed videos muted when pressing the volume buttons\n- Sleep timer can stop playback after a chosen chapter\n- Improved selection of quality, subtitles and audio tracks\n- Set several preferred languages for audio tracks and subtitles\n- Option to enable captions when the preferred audio track isn't available\n- More options to hide buttons under the player and in the context menu\n- Improved playback fix mechanism\n- Fixed YouTube Premium downloads on sideloaded installs (requires a YouTube Premium subscription)\n\nFeed & Shorts\n- Hide sponsored videos in profiles, new Playables and other feed elements (see the Feed section)\n- Hide the new ads in Shorts\n- Improved hiding of unwanted elements\n- Fixed Shorts auto-skip on newer versions\n\nTab bar\n- Add playlists as tabs\n- Improved tab editor, tabs can now be edited offline\n- The Downloads tab no longer reappears on every launch\n\nSponsorBlock\n- Submit segments, vote on existing ones and change their categories\n- View all sponsor segments from the SponsorBlock menu in the player overlay\n\nInterface & Settings\n- Liquid Glass support (enable in Interface settings)\n- The keyboard always stays original regardless of the selected interface, except for the floating keyboard\n- Removed the OLED keyboard on iOS 27 (no longer works on sideload)\n- Fixed sheets not following the YouTube theme\n- More options to hide navigation bar buttons\n- All menus redesigned, improved search bar and Split View support on iPad\n- License status and date in the tweak's settings\n- Fixed random \"Access denied\" errors\n\nOther\n- Adapted for YouTube 21.43 and iPhone Duo: floating tab bar, new channel watermarks, OLED theme in the new feed\n- Fixed playback issues\n- Improved support for legacy versions\n- Improved opening of videos from links"
+          "date": "2026-12-02T015:00:00+03:00",
+          "size": 118866978,
+          "downloadURL": "https://github.com/dvntm0/AltStore/releases/download/0.0.1/ytp_6.0.1+19.20.2.ipa",
+          "localizedDescription": "YouTube Plus v6.0.1\n\n- Added \"Hide subscriptions bar\" option to Navigation bar settings: hides the bar with subscribed channels and the chips below it in the Subscriptions tab\n- \"Hide Lens\" in Shorts settings now also hides the Lens button above the play button when a Short is paused\n- Added Native tab bar to replace YouTube's new floating tab bar\n- Added the YouTube Plus download button under the player\n- Fixed watch history issues\n- Fixed Original preferred captions picking the wrong language on videos with a single audio track, in both the YouTube player and the YTP player\n- Auto-generated captions now prefers auto-generated captions in the original language over translated ones when no official track is available\n- Fixed an audio stutter when entering or leaving Picture-in-Picture in the YTP player\n- Fixed Recaps not opening"
         }
       ]
     },
@@ -381,12 +386,12 @@
         ],
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-          "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
           "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
-          "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
+          "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
+          "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
           "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
           "NSMicrophoneUsageDescription": "This lets you include audio with your videos.",
-          "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
+          "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
           "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos."
         }
       },
@@ -510,10 +515,10 @@
         ],
         "privacy": {
           "NSCameraUsageDescription": "Twitch needs permission to access the camera on this device to stream live video and change your profile image.",
-          "NSUserTrackingUsageDescription": "Your iOS advertising ID and device data will be used to support creators and provide a personal ad experience.",
-          "NSPhotoLibraryAddUsageDescription": "Twitch needs permission to write to your photo library in order to save images.",
           "NSLocalNetworkUsageDescription": "Twitch uses the local network to discover Cast-enabled devices on your WiFi network.",
-          "NSMicrophoneUsageDescription": "Twitch needs permission to access the microphone on this device to stream live video."
+          "NSMicrophoneUsageDescription": "Twitch needs permission to access the microphone on this device to stream live video.",
+          "NSPhotoLibraryAddUsageDescription": "Twitch needs permission to write to your photo library in order to save images.",
+          "NSUserTrackingUsageDescription": "Your iOS advertising ID and device data will be used to support creators and provide a personal ad experience."
         }
       },
       "versions": [
